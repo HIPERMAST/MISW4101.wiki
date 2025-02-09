@@ -2,7 +2,7 @@
 * [Conceptual Model](Conceptual-Model)
 ----------------------
 ### User Stories
-* List of User Stories
+* User Stories
 ----------------------
-### Design
+### UML Design of the solution
 * UML Design of the solution
